@@ -134,8 +134,8 @@ if ( $data && is_numeric( $data['id'] ) ) {
 	
         $args["globals"]["hero"]["button_link"] = $button_link;
         $args["globals"]["hero"]["heading"] = sanitize_text_field($settings["hero_heading"]);
-        $args["globals"]["hero"]["subheading"] = $settings["hero_subheading"];
-        $args["globals"]["hero"]["footer_text"] = $settings["hero_footer_text"];
+        $args["globals"]["hero"]["subheading"] = sanitize_text_field($settings["hero_subheading"]);
+        $args["globals"]["hero"]["footer_text"] = sanitize_text_field($settings["hero_footer_text"]);
         $args["globals"]["hero"]["form_heading"] = sanitize_text_field($settings["hero_form_heading"]);
         $args["globals"]["hero"]["form_subheading"] = sanitize_text_field($settings["hero_form_subheading"]);
         $args["globals"]["hero"]["button_text"] = sanitize_text_field($settings["hero_button_text"]);
